@@ -1,4 +1,3 @@
-
 ## Vagrant setup
 
 ### Install dependencies
