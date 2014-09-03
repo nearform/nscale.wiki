@@ -1,49 +1,76 @@
 # NodeScale
-definition
 
-* resource 1
-* resource 2
-
-# nscale
-definition
-
-* resource 1
-* resource 2
-
-# nsd   
-definition
-
-* resource 1
-* resource 2
-
-# kernel
-definition
-
-* resource 1
-* resource 2
-
-# nsd-server
-definition
-
-* resource 1
-* resource 2
-
-# container
-definition
-
-* resource 1
-* resource 2
-
-# system 
-definition
-
-* resource 1
-* resource 2
+The origanizational name of the deployment management toolkit
 
 # microservice
-definition
 
-* resource 1
-* resource 2
+A small, light-weight, independantly deployable service 
+having a single focused purpose, designed to communicate
+with other microservices via a well defined interface to 
+provide business value. 
+
+* [Microservices][]
+
+# container
+
+An isolated host environment that can contain other containers and/or 
+microservices. May be a virtual machine, a docker container or some
+other process that provides an isolated OS-like system.
+
+* [Containers][]
+
+# system 
+
+A collection of containers representing a topological deployment strategy.
+
+* [CLI Readme#system][] 
 
 
+# nscale
+
+The module name of the deployment management toolkit
+
+* <http://npmjs.org/nscale>
+* <http://github.com/nearform/nscale>
+
+# nsd   
+
+The CLI executable installed when the `nscale` module is installed,
+the `nscale-client` is the actual module that `nsd` executable links to.
+
+* <http://github.com/nearform/nscale-client>
+* [CLI Readme][]
+
+
+# kernel
+
+A server-based RPC kernel that supports the `nscale-protocol`, this
+must be available for the `nscale-client` (the `nsd` executable) to function.
+
+* <http://github.com/nearform/nscale-kernel>
+* <http://github.com/nearform/nscale-protocol>
+* <http://github.com/nearform/nscale-api>
+* [Kernel Readme]
+
+
+# nsd-server
+
+The executable installed by the `nscale` module that links to the nscale-kernel
+executable. Use it to boot the kernel.
+
+* <http://github.com/nearform/nscale>
+* <http://github.com/nearform/nscale-kernel>
+
+
+
+
+
+
+
+
+[CLI Readme]: CLI-Readme
+[CLI Readme#system]: CLI-Readme#system
+
+[Kernel Readme]: Kernel-Readme
+[Microservices]: Concept-Microservices
+[Containers]: Concept-Containers

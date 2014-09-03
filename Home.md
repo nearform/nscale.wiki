@@ -20,7 +20,7 @@ oriented production systems as straightforward as possible.
 
 ## Concepts
 
-* [Glossary][] ![][0]
+* [Glossary][] ![][30]
 * [Microservices][] ![][0]
 * [Containers][] ![][0]
 
