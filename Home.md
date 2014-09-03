@@ -48,6 +48,8 @@ oriented production systems as straightforward as possible.
 
 [Linux Setup Guide]: Linux-Setup-Guide
 [OS X Setup Guide]: OS-X-Setup-Guide
+[AWS Setup Guide]: AWS-Setup-Guide
+
 
 [Linux Development Quick Start Guide]: Linux-Development-Quick-Start-Guide
 [OS X Development Quick Start Guide]: OS-X-Development-Quick-Start-Guide
