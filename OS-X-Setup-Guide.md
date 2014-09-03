@@ -1,0 +1,102 @@
+# Node
+
+First we need to ensure we have the latest stable version of
+Node installed. A quick way to check is to open terminal.app
+and run
+
+```sh
+node -v
+```
+
+If the command isn't found or the version is less than 0.10.x
+then we'll need install or upgrade Node. 
+
+## Installing Node
+We can head over to <http://nodejs.org> and click the install button, 
+this will download a `.pkg` installer, all we need to do is run it and
+follow the installer steps.
+
+## Upgrading Node
+
+A great way to quickly upgrade is to run the following in our terminal
+
+```sh
+sudo npm i -g n
+sudo n latest
+```
+
+# Git
+
+NodeScale also depends on Git, we can check whether this is installed
+by opening a terminal and typing
+
+```
+git --version
+```
+
+If we recieve a command not found error, then there's a number of ways
+we can install, if we have homebrew installed we can do
+
+```
+brew install git
+```
+
+Alternatively we can use the OS X [package installer][git-install]
+
+# Github keys
+
+NodeScale uses both and git and Github extensively, in order for commands
+like `nsd system clone` to work, we need to ensure we have ssh-keys set up
+with Github. We can test if our keys are correctly set up like so:
+
+```
+ssh -T -o "VerifyHostKeyDNS yes" git@github.com
+```
+If we're correctly set up, Github will respond that we're succesfully authenticated,
+if not we can use the [generating ssh keys article][] to set up ssh-key access.
+
+# Docker
+
+Docker provides containers, that can be thought of as isolated environments
+that provide the benefits of running virtual machines but at much
+lower resource cost (see [What is Docker][] for more).
+
+If we don't have docker installed, we'll need to follow the 
+[installation guide for OS X][docker-install].
+
+
+# NodeScale
+
+The main NPM module for NodeScale is called `nscale`. 
+
+To install `nscale` we simply run
+
+```sh
+sudo npm i -g nscale
+```
+
+This will provide an executable named `nsd` (standing for NodeScale Deployer), 
+which is the main tool for managing distrubuted systems deployment. 
+
+We can test that the install was successful by attempting to run the executable:
+
+```
+nsd
+```
+
+This should show the help output. 
+
+# Next Steps
+
+* [OS X Development Quick Start Guide][]
+
+
+
+[OS X Development Quick Start Guide]: OS-X-Development-Quick-Start-Guide
+
+[What is Docker]: https://www.docker.com/whatisdocker/
+
+[git-install]: http://sourceforge.net/projects/git-osx-installer/
+[docker-install]: https://docs.docker.com/installation/mac/
+
+[generating ssh keys article]: https://help.github.com/articles/generating-ssh-keys
