@@ -43,17 +43,35 @@ brew install git
 
 Alternatively we can use the OS X [package installer][git-install]
 
-# Github keys
+# Github
 
 NodeScale uses both and git and Github extensively, in order for commands
-like `nsd system clone` to work, we need to ensure we have ssh-keys set up
-with Github. We can test if our keys are correctly set up like so:
+like `nsd system clone` to work. We need to have the git user name and
+email set to our Github login and have `ssh-keys` set up with Github. 
+
+To set our Github use and email we do:
+
+```
+git config --global user.name "<user name>"
+git config --global user.email "<email>"
+```
+
+To generate keys:
+
+```
+ssh-keygen -t rsa -C "<email>"
+```
+
+Finally we can copy the contents of `id_rsa.pub` (having chosen where to store it with `ssh-keygen`) to Github (see [Adding SSH keys to Github][] for help).
+
+We can test if our keys are correctly set up like so:
 
 ```
 ssh -T -o "VerifyHostKeyDNS yes" git@github.com
 ```
-If we're correctly set up, Github will respond that we're succesfully authenticated,
-if not we can use the [generating ssh keys article][] to set up ssh-key access.
+
+If we're correctly set up, Github will respond that we're succesfully authenticated.
+
 
 # Docker
 
@@ -99,4 +117,4 @@ This should show the help output.
 [git-install]: http://sourceforge.net/projects/git-osx-installer/
 [docker-install]: https://docs.docker.com/installation/mac/
 
-[generating ssh keys article]: https://help.github.com/articles/generating-ssh-keys
+[Adding SSH keys to Github]: https://help.github.com/articles/generating-ssh-keys#step-3-add-your-ssh-key-to-github

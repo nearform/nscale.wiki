@@ -7,12 +7,14 @@ oriented production systems as straightforward as possible.
 ## Setup
 * [Linux Setup Guide][] ![][100]
 * [OS X Setup Guide][] ![][100]
+* [AWS Setup Guide][] ![][100]
+
 
 ## Quick Start
 
 * [Linux Development Quick Start Guide][] ![][90]
 * [OS X Development Quick Start Guide][] ![][90]
-* [AWS Deployment Quick Start Guide][] ![][0]
+* [AWS Deployment Quick Start Guide][] ![][90]
 * [Vagrant Rapid Start Guide][] ![][100]
 
 
