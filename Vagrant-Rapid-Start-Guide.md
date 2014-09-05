@@ -66,13 +66,13 @@ nsd login
 ### Clone nfd demo
 
 ```sh
-nsd system clone git@github.com:nearform/nfddemo.git
+nsd system clone git@github.com:nearform/nscaledemo.git
 ```
 
 ### Build web container
 
 ```sh
-nsd container build nfddemo web
+nsd container build nscaledemo web
 ```
 
 ### Deploy nfd demo
@@ -80,8 +80,8 @@ nsd container build nfddemo web
 Replace \<revision_id\> with the latest revision shown by the revision list command.
 
 ```sh
-nsd revision list nfddemo
-nsd revision deploy nfddemo <revision_id>
+nsd revision list nscaledemo
+nsd revision deploy nscaledemo <revision_id>
 ```
 
 ### Test nfd demo is up and running

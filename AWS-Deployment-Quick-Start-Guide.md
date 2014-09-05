@@ -46,7 +46,7 @@ We'll be using nearForm's canonical "Hello World" example.
 To clone the system we do, 
 
 ```
-nsd system clone git@github.com:nearform/nfddemo.git
+nsd system clone git@github.com:nearform/nscaledemo.git
 ```
 
 It doesn't matter what directory we're in when we do this. NodeScale
@@ -65,7 +65,7 @@ This should output something like this
 
 ```
 Name                           Id
-nfddemo                        e1144711-47bb-5931-9117-94f01dd20f6f
+nscaledemo                        e1144711-47bb-5931-9117-94f01dd20f6f
 ```
 
 # Listing Containers
@@ -81,7 +81,7 @@ The nsd help for `nsd container list` requires a `systemid`, however
 we can also reference our system by name
 
 ```
-nsd container list nfddemo
+nsd container list nscaledemo
 ```
 
 In both cases, `nsd`  should output
@@ -107,7 +107,7 @@ a web server, that responds to requests with an HTML file containing "Hello Worl
 
 
 ```
-nsd container build nfddemo web
+nsd container build nscaledemo web
 ```
 
 # Deploying a System
@@ -116,7 +116,7 @@ Any time we build a container, our system is modified, this is reflected
 in the revision list
 
 ```
-nsd revision list nfddemo
+nsd revision list nscaledemo
 ```
 
 To deploy our system in it's latest state, we take the top revision number
@@ -124,10 +124,10 @@ use it with `revision deploy`. So if the latest revision id was `2a934f8e9cf8c98
 we would do:
 
 ```
-nsd revision deploy nfddemo 2a934f8e9cf8c98f2ac
+nsd revision deploy nscaledemo 2a934f8e9cf8c98f2ac
 ```
 
-If that was successful, if we list our revisions again with `nsd revision list nfddemo` the revision we have deployed should have `true` in the `deployed` column:
+If that was successful, if we list our revisions again with `nsd revision list nscaledemo` the revision we have deployed should have `true` in the `deployed` column:
 
 ```
 revision             deployed who                                                     time                      description
