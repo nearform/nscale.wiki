@@ -28,7 +28,7 @@ oriented production systems as straightforward as possible.
 
 * [Getting Started: From Scratch][] ![][0]
 * [Getting Started: Migrating][] ![][0]
-* _Interactive Walkthrough_
+* [Interactive Walkthrough][] ![][0]
 
 ## Manuals and Readmes
 
@@ -40,6 +40,10 @@ oriented production systems as straightforward as possible.
 
 * [Open Source][] ![][0]
 * [Enterprise][] ![][0]
+
+## Contributing
+* [Wiki Contribution Guide][] ![][0]
+* [Wiki Progress Status][] 
 
 
 <!-- url references -->
@@ -70,6 +74,9 @@ oriented production systems as straightforward as possible.
 
 [Open Source]: Roadmap-Open-Source
 [Enterprise]: Roadmap-Enterprise
+
+[Wiki Contribution Guide][]: Wiki-Contribution-Guide
+[Wiki Progress Status][]: _Progress
 
 
 <!-- progress bar image "macros" -->

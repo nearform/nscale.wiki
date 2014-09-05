@@ -5,41 +5,28 @@ management toolkit that makes deploying and maintaining service
 oriented production systems as straightforward as possible.
 
 ## Setup
-* [Linux Setup Guide][] ![][100]
-* [OS X Setup Guide][] ![][100]
-* [AWS Setup Guide][] ![][100]
+* [Linux Setup Guide][]
+* [OS X Setup Guide][]
+* [AWS Setup Guide][]
 
 
 ## Quick Start
 
-* [Linux Development Quick Start Guide][] ![][90]
-* [OS X Development Quick Start Guide][] ![][90]
-* [AWS Deployment Quick Start Guide][] ![][90]
-* [Vagrant Rapid Start Guide][] ![][100]
+* [Linux Development Quick Start Guide][]
+* [OS X Development Quick Start Guide][]
+* [AWS Deployment Quick Start Guide][]
+* [Vagrant Rapid Start Guide][]
 
-
-## Concepts
-
-* [Glossary][] ![][30]
-* [Microservices][] ![][0]
-* [Containers][] ![][0]
-
-## Tutorials
-
-* [Getting Started: From Scratch][] ![][0]
-* [Getting Started: Migrating][] ![][0]
-* _Interactive Walkthrough_
 
 ## Manuals and Readmes
 
-* [User Manual][] ![][0]
-* [CLI Readme][] ![][80]
-* [Kernel Readme][] ![][10]
+* [CLI Readme][]
 
 ## Roadmaps
 
-* [Open Source][] ![][0]
-* [Enterprise][] ![][0]
+
+## Contributing
+* [Wiki Progress Status][] 
 
 
 <!-- url references -->
@@ -70,6 +57,9 @@ oriented production systems as straightforward as possible.
 
 [Open Source]: Roadmap-Open-Source
 [Enterprise]: Roadmap-Enterprise
+
+[Wiki Contribution Guide][]: Wiki-Contribution-Guide
+[Wiki Progress Status][]: _Progress
 
 
 <!-- progress bar image "macros" -->
