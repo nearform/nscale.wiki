@@ -17,12 +17,9 @@ oriented production systems as straightforward as possible.
 * [AWS Deployment Quick Start Guide][]
 * [Vagrant Rapid Start Guide][]
 
-
 ## Manuals and Readmes
 
 * [CLI Readme][]
-
-## Roadmaps
 
 
 ## Contributing
@@ -58,8 +55,8 @@ oriented production systems as straightforward as possible.
 [Open Source]: Roadmap-Open-Source
 [Enterprise]: Roadmap-Enterprise
 
-[Wiki Contribution Guide][]: Wiki-Contribution-Guide
-[Wiki Progress Status][]: _Progress
+[Wiki Contribution Guide]: Wiki-Contribution-Guide
+[Wiki Progress Status]: _Progress
 
 
 <!-- progress bar image "macros" -->
