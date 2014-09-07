@@ -143,14 +143,6 @@ open http://localhost:8000
 
 We should see "Hello World!". 
 
-# Spin Down
-
-When we're done, we can spin down our deployment with
-
-```
-#todo
-```
-
 
 # Next Steps
 
