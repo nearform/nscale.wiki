@@ -49,10 +49,10 @@ npm install -g nscale
 
 ### Run nscale server
 
-SSH into the vagrant box in a different terminal window before running the nscale server.
+SSH into the vagrant box and run the following to start the kernel server
 
 ```sh
-nsd-server -c /usr/local/etc/nscale/config.json
+nsd server start
 ```
 
 ### Login

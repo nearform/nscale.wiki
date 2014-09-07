@@ -36,24 +36,20 @@ machine.
 
 # Booting the `nscale` kernel
 The `nsd` executable is a command line client app, it interacts
-with a kernel server. Any `nsd` commands rely entirely on the 
+with a kernel server. Most `nsd` commands rely entirely on the 
 kernel server, so the first thing we need to do is start it:
 
 ```
-nsd-server -c /usr/local/etc/nscale/config.json
+nsd server start
 ```
 
 This command must be run in the same terminal that we ran
 `boot2docker up` and exported the `DOCKER_HOST` in.
 
-Let's leave that running in it's own terminal window, and
-open a new terminal.
-
 ***
 In a production scenario (or as a convenience) we could
 create a small script to run the kernel server on start up.
 ***
-
 
 
 See the [OS X Setup Guide][] for more information on Docker.

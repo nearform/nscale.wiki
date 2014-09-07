@@ -13,15 +13,12 @@ to prepare your system.
 
 # Booting the `nscale` kernel
 The `nsd` executable is a command line client app, it interacts
-with a kernel server. Any `nsd` commands rely entirely on the 
+with a kernel server. Most `nsd` commands rely on the 
 kernel server, so the first thing we need to do is start it:
 
 ```
-nsd-server -c /usr/local/etc/nscale/config.json
+nsd server start
 ```
-
-Let's leave that running in it's own terminal window, and
-open a new terminal.
 
 ***
 In a production scenario (or as a convenience) we could

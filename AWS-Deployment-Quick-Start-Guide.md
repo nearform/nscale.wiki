@@ -17,21 +17,21 @@ ssh -i <keysfile.pem> ubuntu@<public ip>
 
 # Booting the `nscale` kernel
 The `nsd` executable is a command line client app, it interacts
-with a kernel server. Any `nsd` commands rely entirely on the 
-kernel server, so the first thing we need to do is start it:
+with a kernel server. Most `nsd` commands rely entirely on the 
+kernel server, to spin up the kernel server we do the following:
 
 ```
-nohup nsd-server -c /usr/local/etc/nscale/config.json &
+nsd server start
 ```
-
-The `nohup` command stands for "no hangup", it prevents
-the `nsd-server` from closing after exiting ssh. The ampersand
-(`&`) at the end of the command causes it to run the background. 
-
 
 ***
-A more sophisticated approach would be to create a small script 
-to run the kernel server on start up.
+Ideally we would want to include this command in a start up script,
+when entering a production deployment scenario
+***
+
+***
+If available this command will also start the server that hosts
+the web based control panel ui (`nscale-web`)
 ***
 
 

@@ -53,18 +53,6 @@ must be available for the `nscale-client` (the `nsd` executable) to function.
 * [Kernel Readme]
 
 
-# nsd-server
-
-The executable installed by the `nscale` module that links to the nscale-kernel
-executable. Use it to boot the kernel.
-
-* <http://github.com/nearform/nscale>
-* <http://github.com/nearform/nscale-kernel>
-
-
-
-
-
 
 
 
