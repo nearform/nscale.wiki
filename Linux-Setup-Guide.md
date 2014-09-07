@@ -38,7 +38,7 @@ sudo n latest
 
 # Git
 
-NodeScale also depends on Git, we can check whether this is installed
+`nscale` also depends on Git, we can check whether this is installed
 by opening a terminal and typing
 
 ```
@@ -61,7 +61,7 @@ sudo make prefix=/usr/local install
 
 # Github
 
-NodeScale uses both and git and Github extensively, in order for commands
+`nscale` uses both and git and Github extensively, in order for commands
 like `nsd system clone` to work. We need to have the git user name and
 email set to our Github login and have `ssh-keys` set up with Github. 
 
@@ -100,9 +100,9 @@ distro or we can try [downloading the binaries][docker-install-binaries]
 (prefer the packages though).
 
 
-# NodeScale
+# `nscale`
 
-The main NPM module for NodeScale is called `nscale`. 
+The main NPM module for `nscale` is called `nscale`. 
 
 To install `nscale` we simply run
 
@@ -110,7 +110,7 @@ To install `nscale` we simply run
 sudo npm i -g nscale
 ```
 
-This will provide an executable named `nsd` (standing for NodeScale Deployer), 
+This will provide an executable named `nsd` (standing for `nscale` Deployer), 
 which is the main tool for managing distrubuted systems deployment. 
 
 We can test that the install was successful by attempting to run the executable:
@@ -131,7 +131,7 @@ This should show the help output.
 
 
 
-[NodeScale]: #nodescale
+[`nscale`]: #`nscale`
 
 [What is Docker]: https://www.docker.com/whatisdocker/
 [docker-install]: https://docs.docker.com/installation/#installation

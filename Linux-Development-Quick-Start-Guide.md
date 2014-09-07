@@ -8,10 +8,10 @@ to prepare your system.
 * Node
 * Git
 * Docker
-* NodeScale
+* `nscale`
 
 
-# Booting the NodeScale kernel
+# Booting the `nscale` kernel
 The `nsd` executable is a command line client app, it interacts
 with a kernel server. Any `nsd` commands rely entirely on the 
 kernel server, so the first thing we need to do is start it:
@@ -43,7 +43,7 @@ To clone the system we do,
 nsd system clone git@github.com:nearform/nscaledemo.git
 ```
 
-It doesn't matter what directory we're in when we do this. NodeScale
+It doesn't matter what directory we're in when we do this. `nscale`
 manages any imported files internally - we simply interact with
 the system those files represent through the `nsd` command line interface. 
 

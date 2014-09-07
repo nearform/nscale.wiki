@@ -35,7 +35,7 @@ sudo n latest
 
 # Github
 
-NodeScale uses both and git and Github extensively, in order for commands
+`nscale` uses both and git and Github extensively, in order for commands
 like `nsd system clone` to work. We need to have the git user name and
 email set to our Github login and have `ssh-keys` set up with Github. 
 

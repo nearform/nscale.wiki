@@ -1,6 +1,6 @@
-# NodeScale
+# `nscale`
 
-Welcome to the NodeScale documentation. NodeScale is a deployment
+Welcome to the `nscale` documentation. `nscale` is a deployment
 management toolkit that makes deploying and maintaining service 
 oriented production systems as straightforward as possible.
 
@@ -12,9 +12,9 @@ oriented production systems as straightforward as possible.
 
 ## Quick Start
 
-* [Linux Development Quick Start Guide][] ![][90]
-* [OS X Development Quick Start Guide][] ![][90]
-* [AWS Deployment Quick Start Guide][] ![][90]
+* [Linux Development Quick Start Guide][] ![][100]
+* [OS X Development Quick Start Guide][] ![][100]
+* [AWS Deployment Quick Start Guide][] ![][100]
 * [Vagrant Rapid Start Guide][] ![][100]
 
 

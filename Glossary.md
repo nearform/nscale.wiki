@@ -1,4 +1,4 @@
-# NodeScale
+# `nscale`
 
 The origanizational name of the deployment management toolkit
 

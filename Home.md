@@ -1,6 +1,6 @@
-# NodeScale
+# `nscale`
 
-Welcome to the NodeScale documentation. NodeScale is a deployment
+Welcome to the `nscale` documentation. `nscale` is a deployment
 management toolkit that makes deploying and maintaining service 
 oriented production systems as straightforward as possible.
 
