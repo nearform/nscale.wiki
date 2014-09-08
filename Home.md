@@ -1,4 +1,4 @@
-# `nscale`
+# nscale
 
 Welcome to the `nscale` documentation. `nscale` is a deployment
 management toolkit that makes deploying and maintaining service 
