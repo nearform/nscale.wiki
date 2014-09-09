@@ -22,7 +22,7 @@ A great way to quickly upgrade is to run the following in our terminal
 
 ```sh
 sudo npm i -g n
-sudo n latest
+sudo n stable
 ```
 
 # Git
