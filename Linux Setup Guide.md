@@ -11,21 +11,35 @@ node -v
 If the command isn't found or the version is less than 0.10.x
 then we'll need install or upgrade Node. 
 
-### Installing Node
-We can head over to <http://nodejs.org> and click the install button, 
-this will download a `.tar.gz` file, which we can build like so
+### Build dependencies
+
+If you are running on a fresh linux installation, you might miss some packages for building node.js from source.
+
+On a standard Ubuntu 14.04 LTS release (like on AWS):
+```bash
+$ sudo apt-get install build-essential gcc g++ make
+```
+
+### Installing Node from source
+
+Open a terminal, and type:
 
 ```sh
-tar -xvf node-v0.10.31-linux-x86.tar.gz # <-- example file name
-cd node-v0.10.31-linux-x86
+curl -O http://nodejs.org/dist/v0.10.32/node-v0.10.32.tar.gz
+http://nodejs.org/dist/v0.10.32/node-v0.10.32.tar.gz
+cd node-v0.10.32
 ./configure
 make 
 sudo make install
 ```
 
+Check on the [node.js download page](hhttp://nodejs.org/download/) that you are downloading the latest version in the 0.10.x series.
+
 Prefer this method to using a distros installer (like `apt-get`, `yum`, etc)
 as versions tend to lag behind the latest release and  Debian-like system in particular install the Node executable as `nodejs` which tends to 
 break command line scripts (so you have to set up soft links).
+
+Another alternative is to use [nvm](http://github.com/creationix/nvm), which allows you to install any node.js version.
 
 ### Upgrading Node
 
