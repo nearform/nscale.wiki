@@ -1,5 +1,5 @@
 This guide is designed to get you up and running with `nscale` 
-on Linux as quickly as possible. If you don't have all of
+on OS X as quickly as possible. If you don't have all of
 the below requirements you can use the [OS X Setup Guide][]
 to prepare your system.
 
