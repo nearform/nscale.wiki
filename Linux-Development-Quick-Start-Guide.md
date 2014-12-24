@@ -25,6 +25,12 @@ In a production scenario (or as a convenience) we could
 create a small script to run the kernel server on start up.
 ***
 
+# Login to nsd
+First you must login to nsd.
+
+```
+nsd login
+```
 
 # Cloning a System
 
