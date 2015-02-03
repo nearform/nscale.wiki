@@ -26,7 +26,7 @@ Open a terminal, and type:
 
 ```sh
 curl -O http://nodejs.org/dist/v0.10.32/node-v0.10.32.tar.gz
-http://nodejs.org/dist/v0.10.32/node-v0.10.32.tar.gz
+tar -xvf node-v0.10.32.tar.gz
 cd node-v0.10.32
 ./configure
 make 
